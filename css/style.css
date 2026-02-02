@@ -1,0 +1,53 @@
+/* usually we place css rules that should apply at all screensizes first before any media query */
+
+body {
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode';
+  font-size: 1.1rem;
+}
+
+/* css media queries for a couple different screen widths (breakpoint)
+   768px is the classic table portrait view breakpoint */
+@media (min-width: 768px) {
+  /* inside the curlies assoc with the media query we place css rules the browser
+     will use ONLY if the @media condition is met, in this case 768px or bigger screen width */
+
+  article {
+    display: flex;
+  }
+
+  .col1 {
+    flex-basis: 60%;
+    max-width: 60%;
+  }
+
+  .col2 {
+    flex-basis: 40%;
+    max-width: 40%;
+  }
+
+  main {
+    display: flex;
+  }
+
+  main article {
+    flex-basis: 80%;
+    max-width: 80%;
+  }
+
+  main aside {
+    flex-basis: 20%;
+    max-width: 20%;
+  }
+}
+
+/* 992px classic small desktop screen */
+@media (min-width: 992px) {
+  main article {
+    flex-basis: 90%;
+    max-width: 90%;
+  }
+  main aside {
+    flex-basis: 10%;
+    max-width: 10%;
+  }
+}
